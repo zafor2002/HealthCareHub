@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCareHub - AI-Driven Virtual Medical Assistant</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                HealthCareHub
+            </div>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="auth-buttons">
+                <a href="#" class="btn btn-secondary" onclick="openModal('loginModal')">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Login
+                </a>
+                <a href="#" class="btn btn-primary" onclick="openModal('registerModal')">
+                    <i class="fas fa-user-plus"></i>
+                    Register
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>AI-Driven Healthcare at Your Fingertips</h1>
+                <p>Experience the future of healthcare with our intelligent virtual medical assistant. Get instant symptom assessment, schedule appointments, and access comprehensive medical care—all powered by advanced AI technology.</p>
+                <div class="hero-actions">
+                    <a href="#" class="btn btn-primary" onclick="openModal('registerModal')">
+                        <i class="fas fa-rocket"></i>
+                        Get Started Free
+                    </a>
+                    <a href="#features" class="btn btn-secondary">
+                        <i class="fas fa-play"></i>
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <i class="fas fa-robot medical-icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Comprehensive Healthcare Solutions</h2>
+                <p>Our AI-powered platform provides everything you need for modern healthcare management</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-user-shield feature-icon"></i>
+                    <h3>Secure Authentication</h3>
+                    <p>Advanced user authentication with role-based access control ensuring patient data security and HIPAA compliance across all interactions.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-calendar-alt feature-icon"></i>
+                    <h3>AI-Powered Scheduling</h3>
+                    <p>Intelligent appointment booking system with automated optimization that considers provider availability, patient preferences, and medical urgency.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-stethoscope feature-icon"></i>
+                    <h3>Symptom Assessment</h3>
+                    <p>Advanced AI-based symptom checker and patient triage system that provides accurate preliminary diagnoses and treatment recommendations.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-robot feature-icon"></i>
+                    <h3>Virtual Assistant</h3>
+                    <p>24/7 AI-powered chatbot providing instant support, answering medical questions, and guiding patients through healthcare processes.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-video feature-icon"></i>
+                    <h3>Telehealth Platform</h3>
+                    <p>Comprehensive video consultation platform with integrated medical tools for remote patient care and virtual consultations.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-line feature-icon"></i>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Real-time analytics and reporting tools providing healthcare insights, patient trends, and operational efficiency metrics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Healthcare Services</h2>
+                <p>Complete medical care ecosystem designed for patients and healthcare providers</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-file-medical service-icon"></i>
+                    <h3>EHR Integration</h3>
+                    <p>Seamless integration with existing Electronic Health Record systems for unified patient data management.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-comments service-icon"></i>
+                    <h3>Secure Messaging</h3>
+                    <p>HIPAA-compliant messaging system enabling secure communication between patients and healthcare providers.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-pills service-icon"></i>
+                    <h3>Prescription Management</h3>
+                    <p>Digital prescription management and medication tracking with automated refill reminders and drug interaction alerts.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-credit-card service-icon"></i>
+                    <h3>Payment Processing</h3>
+                    <p>Secure payment processing for healthcare services with integrated billing and insurance claim management.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-book-medical service-icon"></i>
+                    <h3>Medical Knowledge Base</h3>
+                    <p>Comprehensive medical information repository providing patient education and clinical decision support.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt service-icon"></i>
+                    <h3>Mobile Access</h3>
+                    <p>Full mobile compatibility ensuring healthcare access anytime, anywhere with responsive design and native apps.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section class="dashboard-preview">
+        <div class="container">
+            <div class="dashboard-content">
+                <div class="dashboard-text">
+                    <h2>Intelligent Healthcare Dashboard</h2>
+                    <p>Get real-time insights into patient care, appointment management, and healthcare analytics with our comprehensive dashboard interface.</p>
+                    <ul style="list-style: none; padding: 0; margin: 2rem 0;">
+                        <li style="margin: 1rem 0;"><i class="fas fa-check" style="color: #667eea; margin-right: 1rem;"></i>Real-time patient monitoring</li>
+                        <li style="margin: 1rem 0;"><i class="fas fa-check" style="color: #667eea; margin-right: 1rem;"></i>Automated appointment scheduling</li>
+                        <li style="margin: 1rem 0;"><i class="fas fa-check" style="color: #667eea; margin-right: 1rem;"></i>AI-powered health insights</li>
+                        <li style="margin: 1rem 0;"><i class="fas fa-check" style="color: #667eea; margin-right: 1rem;"></i>Comprehensive reporting tools</li>
+                    </ul>
+                </div>
+                <div class="dashboard-mockup">
+                    <div class="mockup-screen">
+                        <div class="mockup-header">
+                            <h4>Patient Dashboard</h4>
+                            <span style="color: #28a745;">● Online</span>
+                        </div>
+                        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+                            <div class="metric-card">
+                                <h5 style="color: #667eea;">Total Patients</h5>
+                                <h3>2,847</h3>
+                            </div>
+                            <div class="metric-card">
+                                <h5 style="color: #28a745;">Active Sessions</h5>
+                                <h3>156</h3>
+                            </div>
+                            <div class="metric-card">
+                                <h5 style="color: #ff6b6b;">Appointments</h5>
+                                <h3>89</h3>
+                            </div>
+                        </div>
+                        <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px; margin-top: 1rem;">
+                            <h6>Recent Activity</h6>
+                            <p style="margin: 0.5rem 0; font-size: 0.9rem;">🤖 AI Assessment completed for John Doe</p>
+                            <p style="margin: 0.5rem 0; font-size: 0.9rem;">📅 Appointment scheduled with Dr. Smith</p>
+                            <p style="margin: 0.5rem 0; font-size: 0.9rem;">💊 Prescription sent to pharmacy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Healthcare?</h2>
+            <p>Join thousands of healthcare providers and patients who trust HealthCareHub for their medical needs. Start your journey toward better healthcare today.</p>
+            <div class="hero-actions">
+                <a href="#" class="btn btn-primary" onclick="openModal('registerModal')" style="background: white; color: #667eea; font-size: 1.1rem; padding: 1rem 2rem;">
+                    <i class="fas fa-rocket"></i>
+                    Start Free Trial
+                </a>
+                <a href="#contact" class="btn btn-secondary" style="font-size: 1.1rem; padding: 1rem 2rem;">
+                    <i class="fas fa-phone"></i>
+                    Contact Sales
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HealthCareHub</h3>
+                    <p>Revolutionizing healthcare with AI-driven solutions that put patients first. Experience the future of medical care today.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="#" style="margin-right: 1rem; font-size: 1.5rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="margin-right: 1rem; font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="margin-right: 1rem; font-size: 1.5rem;"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" style="font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">AI Symptom Assessment</a></li>
+                        <li><a href="#">Telehealth Consultations</a></li>
+                        <li><a href="#">Appointment Scheduling</a></li>
+                        <li><a href="#">EHR Integration</a></li>
+                        <li><a href="#">Medical Records</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@healthcarehub.com</li>
+                        <li><i class="fas fa-phone"></i> +880xxxxxxxxxxxxxx</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Healthcare Ave, Gulshan, Dhaka</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Support Available</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HealthCareHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <h2 style="margin-bottom: 2rem; text-align: center; color: #667eea;">
+                <i class="fas fa-sign-in-alt"></i> Login to HealthCareHub
+            </h2>
+            <form>
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox"> Remember me
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Login
+                </button>
+                <p style="text-align: center; margin-top: 1rem;">
+                    Don't have an account? <a href="#" onclick="closeModal('loginModal'); openModal('registerModal')" style="color: #667eea;">Register here</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('registerModal')">&times;</span>
+            <h2 style="margin-bottom: 2rem; text-align: center; color: #667eea;">
+                <i class="fas fa-user-plus"></i> Join HealthCareHub
+            </h2>
+            <form>
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input type="text" id="registerName" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email Address</label>
+                    <input type="email" id="registerEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="userType">I am a:</label>
+                    <select id="userType" style="width: 100%; padding: 1rem; border: 2px solid #eee; border-radius: 10px;">
+                        <option value="patient">Patient</option>
+                        <option value="provider">Healthcare Provider</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                    <i class="fas fa-user-plus"></i>
+                    Register
+                </button>
+                <p style="text-align: center; margin-top: 1rem;">
+                    Already have an account? <a href="#" onclick="closeModal('registerModal'); openModal('loginModal')" style="color: #667eea;">Login here</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Modal functionality
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handling
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('This is a demo. In a real application, this would authenticate/register the user.');
+            });
+        });
+    </script>
+</body>
+</html>
